@@ -39,9 +39,9 @@ INSERT INTO plans (service_name, plan_name, category_id, billing_cycle, base_pri
 -- Users (password: Password123!)
 -- bcrypt hash for Password123!
 INSERT INTO users (full_name, email, password_hash, phone, currency) VALUES
-('Mohsin Hassan', 'mohsin@example.com', '$2a$10$RtV66nKVksWY5BPoIP8YtOCsTZlLxiZNz6M8toEMdVtkWwx.covCC', '+92-300-1234567', 'USD');
+('Ali Khurram', 'ali@example.com', '$2a$10$RtV66nKVksWY5BPoIP8YtOCsTZlLxiZNz6M8toEMdVtkWwx.covCC', '+92-300-1234567', 'USD');
 
--- Subscriptions for Mohsin
+-- Subscriptions for Ali
 INSERT INTO subscriptions (user_id, plan_id, custom_name, amount, currency, start_date, next_billing_date, status, auto_renew) VALUES
 (1, 2,  NULL,    17.99, 'USD', '2025-12-01', '2026-06-01', 'active', true),
 (1, 3,  NULL,     9.99, 'USD', '2025-11-15', '2026-06-15', 'active', true),
